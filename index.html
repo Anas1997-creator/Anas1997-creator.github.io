@@ -80,27 +80,30 @@ nav .btn{min-height:44px;padding:0 18px}#menu{display:none;width:46px;height:46p
 #top .t{font-size:clamp(18px,1.700vw,22px);line-height:1.5;margin-top:22px;max-width:50ch}
 .acts{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:32px}.acts .soc{margin-left:auto}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:52px auto 0;border-top:1px solid #ffffff55}.facts div{padding:22px 20px 26px 0}.facts b{display:block;font:800 21px/1.250 "Red Hat Display",sans-serif}.facts span{font-size:15px;color:#dbe7ee}
-@media(min-width:801px){#top h1{max-width:9ch}#top .t{max-width:min(42ch,43vw)}.acts{max-width:47vw}.acts .soc{margin-left:0}}
+@media(min-width:801px){#top h1 span{display:block}#top .t{max-width:min(42ch,43vw)}.acts{max-width:47vw}.acts .soc{margin-left:0}}
 @media(max-width:800px){#top{padding-top:min(108vw,560px)}#top>img{width:100%;height:auto;aspect-ratio:3/4.6;object-position:50% 20%;-webkit-mask:none;mask:none}#top::after{background:linear-gradient(180deg,#04070dd9 0,#0b223900 18%,#0b223900 min(80vw,420px),#0b2239e6 min(122vw,640px),var(--night) min(146vw,760px))}.facts{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:34px}.facts div{padding:14px 12px 12px 0}.facts b{font-size:18px}.acts .soc{margin-left:0;width:100%}}
 </style>
 <header id="top"><img src="assets/anas-klcc.jpg" alt="Anas Ali standing in front of the Petronas Towers at night" fetchpriority="high">
-<div class="in"><h1>From Karachi to Kuala Lumpur.</h1><p class="t">I'm Anas Ali. I spent almost five years running marketing and events in Karachi. Now I'm doing my Master's at IIUM and helping Pakistani students find their own way to Malaysia.</p>
+<div class="in"><h1><span>Marketer.</span> <span>Student.</span> <span>Guide.</span></h1><p class="t">I'm Anas Ali. I have worked with brands like Yango, Swvl and Engro. Today I'm doing my Master's in Marketing at IIUM in Kuala Lumpur, and I help Pakistani students plan their studies in Malaysia.</p>
 <div class="acts"><a class="btn" href="#steps">See how to apply<svg class="ic"><use href="#arr"/></svg></a><a class="btn gl" href="#ask">Ask me a question</a><ul class="soc" aria-label="Contact and social links"><li><a href="https://wa.me/601162409550" aria-label="WhatsApp"><svg class="ic"><use href="#whatsapp"/></svg></a></li><li><a href="https://www.linkedin.com/in/anas-ali-0a6174297" aria-label="LinkedIn"><svg class="ic"><use href="#linkedin"/></svg></a></li><li><a href="mailto:ali.anas@student.iium.edu.my" aria-label="Email"><svg class="ic"><use href="#mail"/></svg></a></li></ul></div>
-<div class="facts"><div><b>Marketing and events</b><span>Almost 5 years in Karachi</span></div><div><b>CRM and automation</b><span>HubSpot, Bitrix24, Airtable</span></div><div><b>MSc Marketing</b><span>IIUM, Kuala Lumpur</span></div><div><b>Student guidance</b><span>Free, no commission</span></div></div></div></header>
+<div class="facts"><div><b>Brand marketing</b><span>Almost 5 years in Karachi</span></div><div><b>CRM and automation</b><span>HubSpot, Bitrix24, Airtable</span></div><div><b>MSc Marketing</b><span>IIUM, Kuala Lumpur</span></div><div><b>Student guidance</b><span>Free, no commission</span></div></div></div></header>
 <main id="main" tabindex="-1">
 <style>
-#about .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,6vw,88px);align-items:center}
-.port{position:relative}.port img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px}
-.tag{position:absolute;left:20px;bottom:20px;background:#fff;border-radius:12px;padding:14px 18px;box-shadow:0 12px 30px #0b223940;line-height:1.35}.tag b{display:block;font:800 20px/1.200 "Red Hat Display",sans-serif}.tag span{font-size:15px;color:var(--soft)}
-#about p{margin-top:18px}.sig.big{height:104px;margin:26px 0 0 -6px;color:var(--red);max-width:100%}.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:30px 0}.edu div{background:var(--sky);border-radius:14px;padding:20px}.edu b{display:block;font:700 19px/1.300 "Red Hat Display",sans-serif}.edu span{color:var(--soft);font-size:16px}
+#brands{padding:clamp(34px,4vw,52px) max(5vw,20px);border-bottom:1px solid var(--line)}#brands p{font-weight:600;color:var(--soft);max-width:none}
+#brands ul{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:16px clamp(26px,4vw,54px);align-items:center}#brands li{font:800 clamp(21px,2vw,27px)/1.2 "Red Hat Display",sans-serif;letter-spacing:-.02em;color:var(--night);white-space:nowrap}#brands img{height:38px;width:auto}
+</style>
+<section id="brands" aria-label="Brands I have worked with"><div class="in"><p>Brands I have worked with through Horseshoe Omnicom, Karachi</p><ul><li>Yango</li><li>Swvl</li><li>Engro</li><li>Askari Life</li><li>Bake Parlor</li><li>Almirah</li><li>A.F. Ferguson</li><li>AWT</li><li>Dealcart</li><li>Coroli Oil</li><li>Switch</li></ul></div></section>
+<style>
+#about .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,6vw,88px);align-items:start}
+#about p+p{margin-top:18px}#about p{font-size:18px}.sig.big{height:104px;margin:26px 0 0 -6px;color:var(--red);max-width:100%}.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:30px 0}.edu div{background:var(--sky);border-radius:14px;padding:20px}.edu b{display:block;font:700 19px/1.300 "Red Hat Display",sans-serif}.edu span{color:var(--soft);font-size:16px}
 @media(max-width:860px){#about .in{grid-template-columns:minmax(0,1fr)}.port img{aspect-ratio:5/5}}@media(max-width:480px){.edu{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="about" class="band"><div class="in">
-<!--PHOTO--><div class="port up"><img src="assets/anas.jpg" alt="Portrait of Anas Ali" loading="lazy"><div class="tag"><b>Anas Ali</b><span>Kuala Lumpur, Malaysia</span></div></div><!--/PHOTO-->
-<div><h2>From running events to studying abroad</h2>
-<p>I worked in marketing and event operations in Karachi for almost five years. In September 2026 I moved to Kuala Lumpur for a Master of Science in Marketing at IIUM.</p>
+
+<div><h2>Marketing is my field. Malaysia is my new home.</h2><svg class="sig big" viewBox="-115 -725 3376 835" role="img" aria-label="Anas Ali"><g><use href="#sigp"/></g><path class="un" pathLength="1" d="M435 83C1406 41 2410 31 3246 43"/></svg></div>
+<div><p>I worked in marketing and operations in Karachi for almost five years, on campaigns for brands in transport, insurance, food and fashion. In September 2026 I moved to Kuala Lumpur for a Master of Science in Marketing at IIUM.</p>
 <p>I filled in the forms, waited for the visa letter, packed for a 30 kilo limit and found my way to campus. Now I explain each step in plain words so the next student has fewer surprises.</p>
-<svg class="sig big" viewBox="-115 -725 3376 835" role="img" aria-label="Anas Ali"><g><use href="#sigp"/></g><path class="un" pathLength="1" d="M435 83C1406 41 2410 31 3246 43"/></svg><div class="edu"><div><b>MSc Marketing</b><span>International Islamic University Malaysia, 2026 to 2028</span></div><div><b>BBA</b><span>Iqra University, Karachi, 2019 to 2023</span></div></div>
+<div class="edu"><div><b>MSc Marketing</b><span>International Islamic University Malaysia, 2026 to 2028</span></div><div><b>BBA</b><span>Iqra University, Karachi, 2019 to 2023</span></div></div>
 <a class="btn" href="https://www.linkedin.com/in/anas-ali-0a6174297"><svg class="ic"><use href="#linkedin"/></svg>View my LinkedIn</a></div></div></section>
 <style>
 .trip{height:380vh;background:var(--night);position:relative}
